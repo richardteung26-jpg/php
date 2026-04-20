@@ -1,0 +1,15 @@
+<html> <!-- 網頁開始 -->
+    <head> <!-- 網頁設定 -->
+        <meta charset="utf-8" /> <!-- 設定編碼 -->
+        <title>登入範例</title> <!-- 網頁標題 -->
+    </head>
+    <body> <!-- 網頁內容 -->
+        <form method=post action="2.login.php"> <!-- 表單送到2.login.php -->
+            帳號：<input type=text name="id"><br /> <!-- 輸入帳號 -->
+            密碼：<input type=password name="pwd"><p></p> <!-- 輸入密碼 -->
+            <input type=submit value="登入"> <!-- 登入按鈕 -->
+            <input type=reset value="清除"> <!-- 清除按鈕 -->
+            
+        </form> <!-- 表單結束 -->
+    </body>
+</html> <!-- 網頁結束 -->
